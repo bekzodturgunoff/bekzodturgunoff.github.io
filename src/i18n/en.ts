@@ -1,393 +1,201 @@
 import type {I18n} from "./types";
 
 const en: I18n = {
-  nav: {
-    links: {
-      about: "My Story",
-      skills: "Tools",
-      caseStudy: "Case Study",
-      work: "Projects",
-      contact: "Say Hi",
-      resume: "Resume",
-    },
+  meta: {
+    title: "Bekzod Turgunov — Co-founder & COO of Octopos",
+    description:
+      "Co-founder and COO of Octopos, the point-of-sale and business system for restaurants, cafés and shops in Uzbekistan and South Korea. Based in Namangan.",
   },
-  hero: {
+  nav: {work: "Work", experience: "Experience", about: "About", contact: "Contact", resume: "Résumé (PDF)"},
+  intro: {
     name: "Bekzod Turgunov",
-    headlineLine1: "I build products",
-    headlineLine2: "people actually use.",
-    subtextLine1: "Frontend \u00B7 Full-stack \u00B7 AI \u00B7 Cloud",
-    subtextLine2: "Tashkent \u2192 Seoul. Shipping code since 2021.",
-    availability: "Available for interesting work",
+    role: "Co-founder & COO, Octopos",
+    location: "Namangan, Uzbekistan",
+    lede:
+      "I co-founded Octopos, the point-of-sale and business system for restaurants, cafés and shops. I lead sales and customer success — every Octopos client so far was signed and set up by me — and I build our website and parts of the frontend.",
+    availability: "Currently working full-time at Octopos.",
   },
-  origin: {
-    grewUp: "Raised in",
-    country: "Uzbekistan.",
-    studied: "Survived Seoul.",
-    building: "Still shipping.",
-    timeline: [
-      {
-        year: "2021",
-        description:
-          "Wrote my first line of code in Uzbekistan. Entirely self-taught, fueled by slow internet and sheer stubbornness.",
-      },
-      {
-        year: "2023",
-        description:
-          "Moved to Seoul. Studied Cyber Security at Sejong University (and learned how to break things properly).",
-      },
-      {
-        year: "Now",
-        description:
-          "Back in Tashkent, shipping real-world products for untapped markets that other developers overlook.",
-      },
-    ],
-    body: "I started coding back in 2021. There was no massive \u201clearn to code\u201d hype in Uzbekistan back then \u2014 just me, an unstable Wi-Fi connection, and an annoying urge to build things. I\u2019d build something, break it completely, fix it, and repeat. I definitely learned more from those chaotic failures than any structured tutorial could ever teach me.\n\nBy 2023, I had shipped enough chaotic side projects to realize how much I still didn\u2019t know. I packed my bags for Seoul to study Cyber Security at Sejong University \u2014 not for the piece of paper, but to truly understand how systems tick under the hood. Now I\u2019m back in Tashkent, focusing on building high-performance products for markets most developers haven\u2019t even noticed yet.",
-    info: "Based in Uzbekistan \u00B7 EN \u00B7 RU \u00B7 KO \u00B7 UZ \u00B7 UTC+5",
+  sections: {
+    work: "Selected work",
+    experience: "Experience",
+    education: "Education",
+    skills: "Skills",
+    languages: "Languages",
+    about: "About",
+    contact: "Contact",
   },
-  craft: {
-    label: "02 — THE CRAFT",
-    headline: "Technology is the material. The product is the point.",
-    body1: "I think in systems. A component isn't just a UI element — it's a contract between the product and the person using it. React is how I write that contract. TypeScript is the discipline that makes night deployments boring. Boring is good in production.",
-    body2: "The stack changes with the problem. Sometimes it's Go and Cloudflare Workers for an edge API. Sometimes it's a full Supabase backend with RLS. The constant is shipping fast without cutting corners. Security isn't added at the end — it's in the architecture from day one.",
-  },
-  about: {
-    title: "Behind the code",
-    body: "I’m a software engineer who looks at code through the lens of a product builder. I cut my teeth coding in Uzbekistan when finding a decent tutorial was harder than debugging the code it gave you. I then spent a few years in Seoul diving deep into system security. \n\nI speak two languages, jump across the full stack without breaking a sweat, and firmly believe that the best code is the code that actually reaches production.",
-    philosophy: [
-      "Production beats perfection. Code running live is worth infinitely more than flawless code sitting idle on localhost.",
-      "Security isn't a feature you slap on at the end. It should be baked into the architecture from line one.",
-      "Fast doesn\u2019t mean fragile. A well-designed system can handle high velocity without falling apart.",
-      "Great products solve painful, real-world problems. Everything else is just expensive pixel pushing.",
-    ],
-  },
-  ending: {
-    headlineLine1: "Not trying to be the smartest",
-    headlineLine2: "developer in the room.",
-    headlineLine3: "Just the one who makes the whole room better.",
-    body: "I'm focusing my energy on distributed systems, security-first architectures, and building meaningful platforms for overlooked markets. If that aligns with what you're spinning up next \u2014 let\u2019s chat.",
-    cta: "Let\u2019s build something real.",
-  },
+  projects: [
+    {
+      slug: "octopos-apps",
+      cover: "/images/projects/octopos_apps/dash_1.webp",
+      name: "Octopos",
+      period: "2024 –",
+      summary: "Eight connected apps for restaurants, cafés and shops: tills, kitchen screen, QR menu, online store, delivery and the owner's dashboard.",
+      role: "Co-founder & COO",
+      stack: "React, TypeScript, Tailwind CSS, TanStack Query, Zustand",
+      link: {label: "octopos.uz", href: "https://octopos.uz"},
+      context:
+        "Octopos began in a family café that ran on paper tickets and a cash box: at closing, nobody could say what the day had really earned. My co-founder Avazbek wrote the first version for that café, and other owners saw it and asked for it. Today Octopos is eight apps that share one live system and keep a venue selling even when the internet drops.",
+      did: [
+        "Signed, installed and onboarded every Octopos client, and run customer support with the team.",
+        "Run day-to-day operations and the free-trial and demo sign-up that brings new owners in.",
+        "Built the octopos.uz website and the product’s translations into Uzbek, Russian, English, Korean and Turkish.",
+        "Work on the dashboard’s frontend and fixed state bugs in the till, alongside our CTO, who leads the apps.",
+        "Presented Octopos in the final of the President Tech Award 2026.",
+      ],
+      outcome: "By November 2026, more than 185,000 orders and about $1.9 million in sales had gone through Octopos, for 21 businesses in Uzbekistan and South Korea.",
+      figures: [
+        {src: "/images/projects/octopos_apps/pos_1.webp", alt: "Octopos POS menu grid", caption: "POS terminal: the menu grid used during service."},
+        {src: "/images/projects/octopos_apps/pos_2.webp", alt: "Octopos POS payment screen", caption: "Payment: change, split bills and partial card payments."},
+        {src: "/images/projects/octopos_apps/pos_3.webp", alt: "Octopos table floor plan", caption: "The floor plan, with each table's status and waiter."},
+        {src: "/images/projects/octopos_apps/kitchen_1.webp", alt: "Octopos kitchen display", caption: "Kitchen display: tickets ordered by preparation time."},
+        {src: "/images/projects/octopos_apps/dash_1.webp", alt: "Octopos dashboard", caption: "Dashboard: sales and the business overview."},
+        {src: "/images/projects/octopos_apps/dash_3.webp", alt: "Octopos inventory screen", caption: "Inventory: stock levels and supplier invoices."},
+      ],
+    },
+    {
+      slug: "octopos-landing",
+      cover: "/images/projects/octopos/octopos.webp",
+      name: "Octopos website",
+      period: "2026",
+      summary: "The public product site, with a free-trial sign-up and demo requests.",
+      role: "Frontend developer",
+      stack: "Astro, Tailwind CSS",
+      link: {label: "octopos.uz", href: "https://octopos.uz"},
+      context:
+        "The earlier site explained the product in long blocks of text, and requesting a demo was hard to find. The goal was a clear, fast site that leads restaurant owners to a trial or a demo.",
+      did: [
+        "Built the site in Astro and Tailwind CSS from a senior designer's layouts, with almost no client-side JavaScript.",
+        "Made interactive previews that show how the POS, kitchen display and dashboard work together.",
+        "Built the free-trial sign-up and the demo request form.",
+        "Set up the SEO structure, metadata and translations, and tuned images and load speed.",
+      ],
+      outcome: "Live at octopos.uz.",
+      figures: [
+        {src: "/images/projects/octopos/octopos_before.webp", alt: "Octopos website before the redesign", caption: "Before: long text blocks and a hidden sign-up."},
+        {src: "/images/projects/octopos/octopos.webp", alt: "Octopos website after the redesign", caption: "After: the product first, a clear path to a trial."},
+      ],
+    },
+    {
+      slug: "bronuz",
+      cover: "/images/projects/bronuz/bronuz_homepage_2.webp",
+      name: "BronUz",
+      period: "2026",
+      summary: "A booking marketplace for sports pitches, cafés and event venues in Uzbekistan.",
+      role: "Personal project — design and development",
+      stack: "React, TypeScript, Supabase, PostgreSQL, Leaflet",
+      link: {label: "bronuz.vercel.app", href: "https://bronuz.vercel.app"},
+      context:
+        "Booking a pitch or a table in Uzbekistan usually means finding a phone number on Instagram and waiting for a reply on Telegram. BronUz puts venues, free slots and bookings in one place.",
+      did: [
+        "Three roles in one app: customers who book, venue owners who manage, and an administrator who approves venues.",
+        "A Supabase backend of 13 tables protected by row-level security, with sensitive admin actions behind database functions.",
+        "A map and filters whose state lives in the URL, so a search can be shared as a link.",
+        "An owner dashboard with a booking calendar, time-slot settings and revenue charts.",
+        "Telegram notifications for new bookings and reminders the day before; installable as a web app.",
+      ],
+      outcome: "A working demo is online at bronuz.vercel.app.",
+      figures: [
+        {src: "/images/projects/bronuz/bronuz_homepage_2.webp", alt: "BronUz search with map", caption: "Search: map, categories and filters kept in the URL."},
+        {src: "/images/projects/bronuz/bronuz_venue.webp", alt: "BronUz venue page", caption: "A venue page with free time slots."},
+        {src: "/images/projects/bronuz/bronuz_business.webp", alt: "BronUz owner dashboard", caption: "Owner dashboard: bookings and revenue."},
+        {src: "/images/projects/bronuz/bronuz_admin.webp", alt: "BronUz admin panel", caption: "Admin panel for approving venues."},
+      ],
+    },
+    {
+      slug: "telegram-bot",
+      name: "Personal assistant",
+      period: "2026",
+      summary: "A Telegram assistant that answers routine messages in English, Russian and Uzbek.",
+      role: "Personal project — backend",
+      stack: "TypeScript, Cloudflare Workers, KV, Gemini, Groq, grammY",
+      link: {label: "@itsbek_bot", href: "https://t.me/itsbek_bot"},
+      context:
+        "Routine questions about prices and availability arrived in three languages and at all hours. I wanted an assistant that answers them the way I would and passes anything important to me.",
+      did: [
+        "Conversation state, user profiles and long-term facts stored in Cloudflare KV.",
+        "Automatic fallback between several language models when one is rate-limited.",
+        "Language detection for English, Russian and Uzbek without heavy libraries.",
+        "Messages about urgent problems or custom pricing are flagged for me instead of answered.",
+        "Reminders set in plain language, a morning summary and web search for current facts.",
+        "A small password-protected admin page for reading logs and switching models.",
+      ],
+      outcome: "Runs on the free tiers of Cloudflare and the model providers. Try it at @itsbek_bot.",
+      figures: [],
+    },
+  ],
+  jobs: [
+    {
+      period: "Jan 2024 – present",
+      company: "Octopos (formerly KDSX)",
+      role: "Co-founder & COO",
+      text:
+        "Run sales, onboarding and customer success for a point-of-sale and business platform used by restaurants, cafés and shops in Uzbekistan and South Korea. Also build the company website and work on the frontend.",
+    },
+    {
+      period: "Mar – May 2026",
+      company: "Darwin Intelligence",
+      role: "Frontend developer",
+      text:
+        "Interfaces for enterprise AI products, including Real GPT and Real STT: presenting structured model output, technical SEO and semantic HTML.",
+    },
+    {
+      period: "Apr 2022 – Feb 2023",
+      company: "Sitelabs",
+      role: "Client relations manager",
+      text: "Coordinated between foreign clients and the development team.",
+    },
+  ],
+  education: [
+    {
+      period: "– 2027",
+      school: "Sejong University, Seoul",
+      detail:
+        "Bachelor's degree in Hospitality and Tourism Management, and a second degree in Information Security (to 2027). Courses in C, advanced C and assembly.",
+    },
+    {
+      period: "2018",
+      school: "Transport and Information Technologies College",
+      detail: "Computer and software engineering technician.",
+    },
+  ],
+  skills: [
+    {group: "Frontend", items: "TypeScript, React, Next.js, Astro, Tailwind CSS, TanStack Query, Zustand, HTML, CSS"},
+    {group: "Backend", items: "Node.js, Supabase, PostgreSQL, Cloudflare Workers"},
+    {group: "Other", items: "Figma, Git, SEO, information security, C, assembly"},
+  ],
+  languages: [
+    {name: "Uzbek", level: "native"},
+    {name: "English", level: "advanced (C1)"},
+    {name: "Russian", level: "elementary (A2)"},
+    {name: "Korean", level: "basic (A1)"},
+  ],
+  about: [
+    "At Octopos I sit between the owners and the product: I sell it, set it up in their venues and bring what they need back to the team. I also write code, mostly frontend in TypeScript and React, which makes it easier to turn an owner's problem into something we can build.",
+    "I studied hospitality and tourism at Sejong University in Seoul, and I am finishing a second degree there in information security.",
+    "I live and work in Namangan, Uzbekistan.",
+  ],
   contact: {
-    heading: "Let\u2019s talk.",
-    intro: "Got a challenging project or just a quick question?",
-    availability: "Usually replies before your coffee gets cold.",
-    ctas: {
-      email: "Email",
-      telegram: "Telegram",
-      phone: "Phone",
-    },
-    form: {
-      name: "Your Name",
-      namePlaceholder: "What should I call you?",
-      email: "Your Email",
-      emailPlaceholder: "you@example.com",
-      message: "Your Message",
-      messagePlaceholder: "What awesome thing are we building?",
-      submit: "Send Message",
-    },
-  },
-  projects: {
-    selectedWork: "Selected Work",
-  },
-  bronUzCaseStudy: {
-    badge: "Case Study",
-    title: "BronUz \u2014 Frictionless Venue Booking",
-    subtitle:
-      "How I built a fully functional multi-vendor booking marketplace for Uzbekistan from a completely blank folder.",
-    meta: [
-      {label: "Client", value: "Personal Project (Pet Project)"},
-      {label: "Role", value: "Solo Full-Stack Dev & Designer"},
-      {label: "Timeline", value: "(2026)"},
-      {
-        label: "Stack",
-        value:
-          "React, Vite, TypeScript, Tailwind CSS, Supabase, PostgreSQL, React Query, Zustand, Leaflet, Recharts, i18next, Vercel",
-      },
-    ],
-    problem: {
-      title: "The Problem",
-      body: "In Uzbekistan, trying to book a football pitch, a table at a cafe, or a local event space is a total logistical nightmare. You usually have to dig up random phone numbers from Instagram or exchange endless Telegram messages hoping someone replies before next week. I wanted to see if I could single-handedly solve this by building a blistering fast, end-to-end marketplace over a single long weekend. It required a seamless customer booking flow, a heavy-duty merchant dashboard for venue owners to track revenue, and a master admin control center.",
-    },
-    research: {
-      title: "How I Built It (And Survived)",
-      bullets: [
-        "Database Architecture: Structured a solid Supabase backend with 13 relational tables, fully locked down with Row-Level Security (RLS) policies and custom Edge Functions for background tasks.",
-        "Interactive Maps & Filters: Coded over 15 frontend pages. Hooked up Leaflet maps with dynamic URL-state synchronization, enabling users to instantly filter across 25+ categories and share exact results via a single link.",
-        "Merchant Command Center: Built a dedicated dashboard for business owners featuring live analytics charts, interactive booking calendars, custom slot controls, and precise team role permissions.",
-        "Secure Admin Gateway: Assembled a master control center for platform approvals, utilizing PostgreSQL SECURITY DEFINER functions to handle sensitive actions without exposing raw database tables.",
-        "Telegram Webhook Pipeline: Integrated a bot that instantly pings venue owners upon a new booking, handles automated 24-hour cron reminders, and serves as an automated support channel.",
-        "Granular Pricing Rules: Implemented logic for customizable loyalty rewards, real-time waitlists, and flexible cancellation windows that business owners can tweak on the fly.",
-        "PWA Support: Added offline caching and native-like service worker workflows using Workbox, making it fully installable on iOS and Android.",
-      ],
-    },
-    design: {
-      title: "The Reality Check",
-      bullets: [
-        "It's completely production-ready and live at bronuz.vercel.app. Real authentication, real DB transactions, and live status updates.",
-        "Successfully managed three completely distinct user personas (Customer, Vendor, Admin) without bloating the layout architecture.",
-        "Proved that solid upfront architectural choices let you ship incredibly fast without leaving a trail of broken code.",
-      ],
-    },
-    images: [
-      {
-        src: "/images/projects/bronuz/bronuz_homepage_2.webp",
-        alt: "BronUz homepage showing map and search cards",
-        caption:
-          "The main discovery view. Keeps map coordinates and search parameters perfectly synced in the URL.",
-      },
-      {
-        src: "/images/projects/bronuz/bronuz_venue.webp",
-        alt: "BronUz venue booking screen",
-        caption:
-          "The venue checkout view where clients pick a date and tap available time slots.",
-      },
-      {
-        src: "/images/projects/bronuz/bronuz_business.webp",
-        alt: "BronUz business dashboard analytics",
-        caption:
-          "The merchant dashboard built for venue owners to track daily payouts and manage bookings.",
-      },
-      {
-        src: "/images/projects/bronuz/bronuz_admin.webp",
-        alt: "BronUz master admin dashboard",
-        caption:
-          "The super-admin panel where I monitor global platform statistics and vet new merchants.",
-      },
-    ],
-    cta: {label: "Launch Live Demo", href: "https://bronuz.vercel.app"},
-  },
-  telegramBotCaseStudy: {
-    badge: "Case Study",
-    title: "My AI Assistant Bot",
-    subtitle:
-      "A lightning-fast Telegram assistant that copies my personality, retains deep context, and costs exactly $0.00 to run.",
-    meta: [
-      {label: "Client", value: "Personal Project"},
-      {label: "Role", value: "Backend / AI Engineer"},
-      {label: "Timeline", value: "2026"},
-      {
-        label: "Stack",
-        value:
-          "TypeScript, Cloudflare Workers, KV, Gemini, Groq, grammY, Serper",
-      },
-    ],
-    problem: {
-      title: "The Problem",
-      body: "Running multiple online projects meant my Telegram inbox was constantly exploding across different time zones. Answering repetitive pricing queries, tracking technical requests, and constantly context-switching between English, Russian, and Uzbek became a massive productivity drain. I built an AI assistant to act as an automated extension of myself \u2014 not a boring, generic chatbot, but a bot configured to match my actual tone, saving me hours of manual texting.",
-    },
-    research: {
-      title: "How I Built It",
-      bullets: [
-        "Three-Tier Memory System: Powered by Cloudflare KV to handle immediate conversation states, user profiles, and long-term fact storage so it never forgets a returning lead.",
-        "Failover Matrix: Architected an automated fallback chain across 5 Gemini models to cleanly handle unexpected rate limits, with ultra-fast Groq models executing deep context parsing in parallel.",
-        "Zero-Latency Language Routing: Used lightweight regex triggers to catch language shifts instantly, adapting on the fly to English, Russian, or Uzbek without wasting precious execution time on heavy NLP libraries.",
-        "Intent Pre-Processor: Built an initial routing layer that scans for critical trigger words (like urgent technical bugs or custom pricing negotiations) to flag me manually instead of letting the AI hallucinate.",
-        "Natural Language Crons: Integrated natural text parsing (e.g., 'remind me tomorrow at 3 PM') to automatically schedule follow-up tasks, trigger morning summaries, and track overdue items.",
-        "Live Web Access: Tied in Serper.dev web scraping, allowing the bot to fetch up-to-the-minute real-world data whenever a user asks for live facts or current context.",
-        "Asynchronous Deep Analysis: Every four messages, a background Groq job asynchronously condenses the chat thread, updates the user's permanent profile, and analyzes conversational sentiment.",
-        "Lightweight Admin Portal: Built a fast, secure web dashboard protected by HTTP Basic Auth to audit chat logs, swap live LLM engines on the fly, and monitor system resources.",
-        "Humanized Typing Delays: Programmed adaptive message pacing that simulates real typing speeds based on urgency, message complexity, and history with that specific user.",
-        "Dual Environment Architecture: Engineered the worker using standard Cloudflare tools but wrapped it in a local Express fallback environment for easy offline debugging.",
-      ],
-    },
-    design: {
-      title: "The Proof of Concept",
-      bullets: [
-        "Flawlessly handles dozens of multi-lingual client conversations daily without requiring my manual intervention.",
-        "The automated follow-up system ensures no prospective client or task falls through the cracks.",
-        "Maintains a grand total hosting and processing bill of exactly $0.00 by maxing out high-performance serverless free tiers.",
-      ],
-    },
-    images: [
-      {
-        src: "/images/projects/tg-bot/3d-stickle-retro-tablet-with-pixel-ai-chatbot-1.png",
-        alt: "Retro tablet with pixel AI chatbot interface",
-        caption:
-          "The pixel-art dashboard tracking assistant states and automated chat interactions.",
-      },
-      {
-        src: "/images/projects/tg-bot/3d-stickle-robot-assistant-device-with-smiling-pixel-face-and-control-knobs.png",
-        alt: "Robot assistant device with smiling pixel face and control knobs",
-        caption:
-          "The assistant's internal concept design: retro styling wrapping modern serverless AI power.",
-      },
-    ],
-    cta: {label: "Test the AI Assistant", href: "https://t.me/itsbek_bot"},
-  },
-  octoposAppsCaseStudy: {
-    badge: "Case Study",
-    title: "Octopos \u2014 High-Load Restaurant Tech",
-    subtitle:
-      "Re-architecting a massive ecosystem of restaurant management suites and real-time POS terminals for breakneck performance.",
-    meta: [
-      {label: "Client", value: "Octopos (Commercial Platform)"},
-      {label: "Role", value: "Lead Frontend Engineer"},
-      {label: "Timeline", value: "2025 - 2026"},
-      {
-        label: "Stack",
-        value:
-          "React, TypeScript, Tailwind CSS, TanStack Query, Zustand, Radix UI, Lucide React, i18next",
-      },
-    ],
-    problem: {
-      title: "The Problem",
-      body: "The original legacy frontend for this comprehensive restaurant management suite was bloated, sluggish, and highly fragile. Waiters faced noticeable input lag during busy rushes, kitchen staff missed critical tickets due to state sync drops, and adding simple client requests was a complete architectural nightmare. I was brought in to completely rewrite and future-proof the core web architecture from scratch, turning a legacy monolith into a blazing-fast workspace.",
-    },
-    research: {
-      title: "What I Overhauled",
-      bullets: [
-        "Ground-Up Frontend Re-architecture: Evicted the legacy codebase entirely for a highly modular React + TypeScript setup engineered explicitly for rendering speed and aggressive asset reuse.",
-        "High-Velocity POS Terminal: Designed and coded a fluid, keyboard-shortcut-driven terminal interface with sub-millisecond cart updates, dynamic bill splitting, and instantaneous item filtering.",
-        "Real-Time Floor Map: Built an interactive, custom drag-and-drop table manager from scratch that safely locks occupied tables globally and updates visual states instantly.",
-        "Reactive Kitchen Monitor (KDS): Engineered a heavy-duty display screen interface for kitchen teams that prioritizes orders by preparation windows, alerts staff visually as tickets age, and guarantees zero missed tickets.",
-        "State Optimization: Replaced convoluted data flows with hyper-focused Zustand micro-stores and optimized TanStack Query caching layers, completely eliminating data drift between cashier stands and the kitchen.",
-        "Robust Internationalization: Implemented dynamic translation schemas that intelligently preserve complex layouts, preventing text wrapping or UI breaking across vastly different language lengths.",
-      ],
-    },
-    design: {
-      title: "The Outcomes",
-      bullets: [
-        "The newly optimized software is actively deployed live across enterprise restaurants and retail hubs via octopos.uz.",
-        "Drastically shrunk the main bundle sizes, ensuring fluid 60fps operation even on low-end, budget Android restaurant tablets.",
-        "Waiters now process transactions in seconds, and kitchen screens pick up orders the exact millisecond they are tapped at the register.",
-      ],
-    },
-    images: [
-      {
-        src: "/images/projects/octopos_apps/dash_1.webp",
-        alt: "Octopos management dashboard showing analytics",
-        caption:
-          "The high-level merchant dashboard where store owners analyze profits, configure menus, and track live inventory.",
-      },
-      {
-        src: "/images/projects/octopos_apps/dash_2.webp",
-        alt: "Octopos order list view",
-        caption:
-          "The granular order monitoring panel tailored for managers tracking active bills and table transactions.",
-      },
-      {
-        src: "/images/projects/octopos_apps/dash_3.webp",
-        alt: "Octopos inventory and purchase tool",
-        caption:
-          "The supply-chain ledger where managers automate low-stock triggers and log external vendor invoices.",
-      },
-      {
-        src: "/images/projects/octopos_apps/pos_1.webp",
-        alt: "Octopos terminal catalog grid",
-        caption:
-          "The optimized checkout matrix built to handle rapid-fire taps during frantic lunch rushes.",
-      },
-      {
-        src: "/images/projects/octopos_apps/pos_2.webp",
-        alt: "Octopos cash register payment screen",
-        caption:
-          "The modal checkout system allowing cashiers to instantly calculate change, process partial card payments, and split tabs.",
-      },
-      {
-        src: "/images/projects/octopos_apps/pos_3.webp",
-        alt: "Octopos interactive layout map",
-        caption:
-          "The custom vector canvas where restaurant owners map out their physical tables, track server ownership, and view occupancy status.",
-      },
-      {
-        src: "/images/projects/octopos_apps/kitchen_1.webp",
-        alt: "Octopos live kitchen display station screen",
-        caption:
-          "The high-visibility Kitchen Display Screen (KDS) engineered to keep chefs coordinated with color-coded preparation timers.",
-      },
-    ],
-    cta: {label: "Explore Octopos Platform", href: "https://octopos.uz"},
-  },
-  octoposLandingCaseStudy: {
-    badge: "Case Study",
-    title: "Octopos Landing Page",
-    subtitle:
-      "Condensing a multifaceted B2B restaurant ecosystem into a highly polished, conversion-oriented SaaS landing experience.",
-    meta: [
-      {label: "Client", value: "Octopos"},
-      {label: "Role", value: "Frontend Engineer \u00B7 UX Implementation"},
-      {label: "Timeline", value: "4 Weeks (2026)"},
-      {label: "Stack", value: "Astro, Tailwind CSS, Resend"},
-    ],
-    problem: {
-      title: "The Challenge",
-      body: "While Octopos had a incredibly mature software suite (Dash, POS, Kitchen), its primary landing page failed to articulate that value clearly. The existing site suffered from dense text blocks, lacked a modern visual narrative, and didn't provide a smooth, frictionless onboarding gateway for restaurant owners looking for a demo.",
-    },
-    research: {
-      title: "What I Executed",
-      bullets: [
-        "Translated high-fidelity designs provided by a senior designer into fully responsive, production-grade web layouts without cutting corners.",
-        "Architected the entire frontend using Astro and Tailwind CSS to ensure near-zero client-side JavaScript overhead and flawless mobile performance.",
-        "Developed interactive UI showcases and interactive wireframe blocks to intuitively demonstrate how Dash, POS, and Kitchen communicate in real time.",
-        "Built a seamless multi-step lead capture flow to sign up business leads for trial access and custom demos.",
-        "Integrated robust backend API triggers for automatic onboarding sequences and reliable email confirmation dispatches via Resend.",
-        "Fine-tuned Core Web Vitals, image rendering pipelines, and clean semantic SEO structure for maximum organic discoverability.",
-      ],
-    },
-    design: {
-      title: "The Return on Investment",
-      bullets: [
-        "Delivered a blazing-fast B2B marketing asset that radically enhanced product clarity and reduced user confusion regarding the platform's features.",
-        "Significantly dropped user drop-off rates on the trial registration page through an optimized, low-friction wizard interface.",
-        "Shipped the entire marketing project from code initialization to final deployment within a strict 4-week window.",
-      ],
-    },
-    images: [
-      {
-        src: "/images/projects/octopos/octopos_before.webp",
-        alt: "Original Octopos landing page before redesign",
-        caption:
-          "The original MVP landing page: heavy text walls, low-contrast hierarchy, and a buried conversion funnel.",
-      },
-      {
-        src: "/images/projects/octopos/octopos.webp",
-        alt: "Screenshot of the Octopos landing page",
-        caption:
-          "The completely transformed desktop view featuring an impactful hero layout, concrete use-cases, and prominent social proof indicators.",
-      },
-    ],
-    cta: {label: "View Live Marketing Site", href: "https://octopos.uz"},
-  },
-  skills: {
-    title: "Tools I Actually Use",
-    groups: [
-      {
-        title: "Frontend Arsenal",
-        items: [
-          "React",
-          "Astro",
-          "TypeScript",
-          "JavaScript",
-          "Tailwind CSS",
-          "Sass",
-          "HTML5 / CSS3",
-        ],
-      },
-      {
-        title: "Backend & Infra",
-        items: ["Node.js", "Supabase", "PostgreSQL", "Python", "Go"],
-      },
-      {
-        title: "Miscellaneous",
-        items: [
-          "Git & GitHub",
-          "CI/CD Pipelines",
-          "Automated Testing",
-          "C / Assembly",
-          "Prompt Engineering",
-          "Vercel",
-        ],
-      },
-    ],
-  },
-  footer: {
+    text: "Email is the best way to reach me. I usually reply within a day.",
     email: "Email",
-    github: "GitHub",
     telegram: "Telegram",
-    resume: "Resume",
-    builtWith:
-      "Crafted using Next.js, Framer Motion, GSAP, and Lenis \u2014 strictly zero templates, zero boring boilerplates.",
+    github: "GitHub",
+    phone: "Phone",
+    resume: "Résumé",
   },
+  caseStudy: {
+    back: "All work",
+    role: "Role",
+    period: "Year",
+    stack: "Stack",
+    link: "Link",
+    context: "Context",
+    did: "What I did",
+    outcome: "Outcome",
+    figure: "Fig.",
+    next: "Next",
+  },
+  footer: "Bekzod Turgunov",
 };
 
 export default en;

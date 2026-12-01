@@ -1,112 +1,82 @@
-interface CaseStudyMeta {
-  label: string;
-  value: string;
-}
+/** One page of site copy. Facts (dates, employers, education) follow the résumé in /public. */
 
-interface CaseStudyImage {
+export interface Figure {
   src: string;
   alt: string;
   caption: string;
 }
 
-interface CTA {
-  label: string;
-  href: string;
+export interface Project {
+  /** URL segment of the case study: /{lang}/case-study/{slug} */
+  slug: string;
+  name: string;
+  /** Shown in the work list, e.g. "2024 –" */
+  period: string;
+  /** One line under the name in the work list. */
+  summary: string;
+  role: string;
+  stack: string;
+  link: {label: string; href: string};
+  /** Screenshot on the home page card; projects without one get a text card. */
+  cover?: string;
+  /** Case study page. */
+  context: string;
+  did: string[];
+  outcome: string;
+  figures: Figure[];
 }
 
-interface CaseStudySection {
-  badge: string;
-  title: string;
-  subtitle: string;
-  meta: CaseStudyMeta[];
-  problem: {title: string; body: string};
-  research: {title: string; bullets: string[]};
-  design: {title: string; bullets: string[]};
-  images: CaseStudyImage[];
-  cta: CTA;
+export interface Job {
+  period: string;
+  company: string;
+  role: string;
+  text: string;
 }
 
 export interface I18n {
-  nav: {
-    links: {
-      about: string;
-      skills: string;
-      caseStudy: string;
-      work: string;
-      contact: string;
-      resume: string;
-    };
-  };
-  hero: {
+  meta: {title: string; description: string};
+  nav: {work: string; experience: string; about: string; contact: string; resume: string};
+  intro: {
     name: string;
-    headlineLine1: string;
-    headlineLine2: string;
-    subtextLine1: string;
-    subtextLine2: string;
+    role: string;
+    location: string;
+    lede: string;
     availability: string;
   };
-  origin: {
-    grewUp: string;
-    country: string;
-    studied: string;
-    building: string;
-    timeline: {year: string; description: string}[];
-    body: string;
-    info: string;
+  sections: {
+    work: string;
+    experience: string;
+    education: string;
+    skills: string;
+    languages: string;
+    about: string;
+    contact: string;
   };
-  craft: {
-    label: string;
-    headline: string;
-    body1: string;
-    body2: string;
-  };
-  about: {
-    title: string;
-    body: string;
-    philosophy: string[];
-  };
-  ending: {
-    headlineLine1: string;
-    headlineLine2: string;
-    headlineLine3: string;
-    body: string;
-    cta: string;
-  };
+  projects: Project[];
+  jobs: Job[];
+  education: {period: string; school: string; detail: string}[];
+  skills: {group: string; items: string}[];
+  languages: {name: string; level: string}[];
+  about: string[];
   contact: {
-    heading: string;
-    intro: string;
-    availability: string;
-    ctas: {
-      email: string;
-      telegram: string;
-      phone: string;
-    };
-    form: {
-      name: string;
-      namePlaceholder: string;
-      email: string;
-      emailPlaceholder: string;
-      message: string;
-      messagePlaceholder: string;
-      submit: string;
-    };
-  };
-  projects: {
-    selectedWork: string;
-  };
-  bronUzCaseStudy: CaseStudySection;
-  telegramBotCaseStudy: CaseStudySection;
-  octoposLandingCaseStudy: CaseStudySection;
-  octoposAppsCaseStudy: CaseStudySection;
-  skills: {
-    title: string;
-    groups: {title: string; items: string[]}[];
-  };
-  footer: {
+    text: string;
     email: string;
-    github: string;
     telegram: string;
+    github: string;
+    phone: string;
     resume: string;
-    builtWith: string;
   };
+  caseStudy: {
+    back: string;
+    role: string;
+    period: string;
+    stack: string;
+    link: string;
+    context: string;
+    did: string;
+    outcome: string;
+    figure: string;
+    next: string;
+  };
+  footer: string;
 }

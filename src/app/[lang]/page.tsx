@@ -1,13 +1,9 @@
 import {getDictionary} from "@/i18n";
-import MainContent from "./MainContent";
+import Home from "@/components/Home";
 
-type Props = {
-  params: Promise<{lang: string}>;
-};
+type Props = {params: Promise<{lang: string}>};
 
 export default async function LangPage({params}: Props) {
   const {lang} = await params;
-  const t = getDictionary(lang);
-
-  return <MainContent t={t} />;
+  return <Home t={getDictionary(lang)} lang={lang} />;
 }

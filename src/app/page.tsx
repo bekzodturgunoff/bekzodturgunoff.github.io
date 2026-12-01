@@ -1,13 +1,14 @@
 import {getDictionary} from "@/i18n";
-import MainContent from "./[lang]/MainContent";
-import LangProvider from "./[lang]/LangProvider";
+import Document from "@/components/Document";
+import Home from "@/components/Home";
+
+/** "/" shows the English page; /en is its canonical URL. */
+export const metadata = {alternates: {canonical: "https://itsbek.me/en"}};
 
 export default function RootPage() {
-  const t = getDictionary("en");
-
   return (
-    <LangProvider lang="en">
-      <MainContent t={t} />
-    </LangProvider>
+    <Document lang="en">
+      <Home t={getDictionary("en")} lang="en" />
+    </Document>
   );
 }

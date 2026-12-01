@@ -1,12 +1,4 @@
-export const CASE_STUDY_MAP: Record<string, string> = {
-  "octopos-apps": "octoposAppsCaseStudy",
-  "bronuz": "bronUzCaseStudy",
-  "telegram-bot": "telegramBotCaseStudy",
-  "octopos-landing": "octoposLandingCaseStudy",
-} as const;
+import en from "@/i18n/en";
 
-export const CASE_STUDY_SLUGS = Object.keys(CASE_STUDY_MAP);
-
-export function getCaseStudyDataKey(slug: string): string | null {
-  return CASE_STUDY_MAP[slug] ?? null;
-}
+/** Case study slugs, in the order of the work list. */
+export const CASE_STUDY_SLUGS = en.projects.map((p) => p.slug);

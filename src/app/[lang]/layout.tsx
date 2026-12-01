@@ -1,11 +1,14 @@
 import type {Metadata} from "next";
 import {SITE_URL, LANGUAGES, OG_LOCALE_MAP, DEFAULT_LANG} from "@/lib/constants";
-import LangProvider from "./LangProvider";
+import {getDictionary} from "@/i18n";
+import Document from "@/components/Document";
 
 type Props = {
   children: React.ReactNode;
   params: Promise<{lang: string}>;
 };
+
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return Object.keys(LANGUAGES).map((lang) => ({lang}));
@@ -13,44 +16,28 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({params}: Props): Promise<Metadata> {
   const {lang} = await params;
-  const locale = lang in OG_LOCALE_MAP ? OG_LOCALE_MAP[lang] : OG_LOCALE_MAP[DEFAULT_LANG];
-  const baseUrl = SITE_URL;
-  const path = `/${lang}`;
-
-  const alternates: Record<string, string> = {};
-  for (const l of Object.keys(LANGUAGES)) {
-    alternates[l] = `${baseUrl}/${l}`;
-  }
-  alternates["x-default"] = `${baseUrl}/${DEFAULT_LANG}`;
+  const t = getDictionary(lang);
+  const languages: Record<string, string> = {};
+  for (const l of Object.keys(LANGUAGES)) languages[l] = `${SITE_URL}/${l}`;
+  languages["x-default"] = `${SITE_URL}/${DEFAULT_LANG}`;
 
   return {
-    alternates: {
-      languages: alternates,
-      canonical: `${baseUrl}/${lang}`,
-    },
+    title: t.meta.title,
+    description: t.meta.description,
+    alternates: {languages, canonical: `${SITE_URL}/${lang}`},
     openGraph: {
-      locale,
+      type: "profile",
+      locale: OG_LOCALE_MAP[lang] ?? OG_LOCALE_MAP[DEFAULT_LANG],
       siteName: "itsbek.me",
-      url: `${baseUrl}${path}`,
-      images: [
-        {
-          url: "/screen.png",
-          width: 1200,
-          height: 630,
-          alt: "itsbek.me",
-        },
-      ],
+      title: t.meta.title,
+      description: t.meta.description,
+      url: `${SITE_URL}/${lang}`,
+      images: [{url: "/images/portrait.jpg", width: 873, height: 1019, alt: t.intro.name}],
     },
-    other: {},
   };
 }
 
 export default async function LangLayout({children, params}: Props) {
   const {lang} = await params;
-
-  return (
-    <LangProvider lang={lang}>
-      {children}
-    </LangProvider>
-  );
+  return <Document lang={lang}>{children}</Document>;
 }
